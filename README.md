@@ -1,25 +1,33 @@
 # Arhiva Loto România – Loto 6/49
 
-Arhivă structurată pentru analiza istorică a extragerilor Loto 6/49. Repository: [dorin/arhiva-loto-romania](https://github.com/dorin/arhiva-loto-romania).
+**Versiune curentă: [0.2.0](releases/v0.2.0.md)**  
+**Data publicării:** 31.12.2026  
+**Stare:** bază consolidată; reconciliere oficială parțială.
 
-> **Stare curentă: versiunea 0.1 – bază consolidată, reconciliere oficială parțială.** Fișierul este publicat și verificat structural, dar nu trebuie descris sau utilizat ca arhivă validată oficial integral.
+Repository-ul conține un registru istoric pentru extragerile Loto 6/49. Versiunea 0.2.0 include corecții documentate, surse oficiale adăugate, o analiză statistică descriptivă și o evidență explicită a verificărilor încă restante.
 
-## Conținutul repository-ului
+## Fișiere
 
-- [`data/extrageri_2022_2026.csv`](data/extrageri_2022_2026.csv) – registrul consolidat al extragerilor.
-- [`reports/raport_reconciliere_2022_2026.md`](reports/raport_reconciliere_2022_2026.md) – metodologia, corecțiile, proveniența și detaliile verificărilor.
+- [Registrul consolidat CSV](data/extrageri_2022_2026.csv)
+- [Raport de reconciliere](reports/raport_reconciliere_2022_2026.md)
+- [Analiză statistică descriptivă](reports/analiza_statistica_v0.2.0.md)
+- [Frecvența tuturor numerelor 1–49](reports/frecventa_numere_v0.2.0.csv)
+- [Istoricul modificărilor](CHANGELOG.md)
+- [Notele versiunii 0.2.0](releases/v0.2.0.md)
+- [Fișierul VERSION](VERSION)
 
-## Situația bazei de date
+## Situația bazei de date în v0.2.0
 
-Ultimul control structural al fișierului CSV a confirmat:
+| Indicator | Valoare |
+|---|---:|
+| Înregistrări | 524 |
+| Extrageri principale | 504 |
+| Extrageri suplimentare | 20 |
+| Înregistrări structurale invalide | 0 |
+| ID-uri duplicate | 0 |
+| Interval acoperit | 2022–24.12.2026 |
 
-- **524** înregistrări în total.
-- **504** extrageri principale și **20** extrageri suplimentare.
-- Fiecare înregistrare conține șase numere întregi distincte, fiecare între 1 și 49.
-- Nu au fost identificate ID-uri duplicate sau înregistrări invalide structural.
-- Ultima extragere inclusă este cea din **24.12.2026**.
-
-### Număr de înregistrări pe an
+### Înregistrări pe an
 
 | An | Înregistrări |
 |---|---:|
@@ -32,66 +40,41 @@ Ultimul control structural al fișierului CSV a confirmat:
 
 ### Statutul verificării numerelor
 
-| Statut în câmpul `status_numere` | Înregistrări |
+| Statut | Înregistrări |
 |---|---:|
-| `confirmat_buletin_oficial` | 8 |
-| `confirmat_arhiva_oficiala` | 116 |
-| `confirmat_document_oficial` | 1 |
-| `confirmare_secundara_neoficiala` | 1 |
-| `neconfirmat_individual` | 398 |
+| `confirmat_arhiva_oficiala` | 118 |
+| `confirmat_buletin_oficial` | 10 |
+| `neconfirmat_individual` | 396 |
 | **Total** | **524** |
 
-**Interpretarea statutelor:**
+**Atenție:** `confirmat_arhiva_oficiala` înseamnă confirmare într-o ediție retrospectivă oficială Loto-Prono, nu neapărat într-un buletin individual. Unele ediții retrospective conțin ele însele neconcordanțe; raportul de reconciliere arată ce sursă a fost preferată și de ce.
 
-- `confirmat_buletin_oficial`: verificat prin publicația oficială individuală a extragerii.
-- `confirmat_arhiva_oficiala`: confirmat în arhiva retrospectivă oficială Loteria Română; nu implică o confruntare separată cu buletinul individual pentru fiecare rând.
-- `confirmat_document_oficial`: confirmat într-un document oficial al extragerii, dar nu printr-o copie găzduită direct pe domeniul loto.ro.
-- `confirmare_secundara_neoficiala`: susținut de surse secundare; buletinul individual oficial nu a fost identificat.
-- `neconfirmat_individual`: importat din arhiva CSV inițială și verificat structural, dar încă neconfruntat individual cu o publicație oficială.
+## Ce s-a schimbat față de v0.1
 
-## Corecții și neconcordanțe identificate
+- Corectat rezultatul din **20.11.2025**: 36, 47, 33, **17**, 34, 3.
+- Corectat rezultatul din **21.12.2025**: 43, 5, 22, 34, **11**, 42.
+- Confirmate cu buletine oficiale înregistrările 19.06.2022 și 12.01.2023; numerele existente erau deja corecte.
+- Confirmat oficial în arhiva retrospectivă rezultatul din 24.05.2026 și actualizat statutul acestuia.
+- Confirmat rezultatul din 26.04.2026 pe baza arhivelor oficiale nr.18 și nr.51; semnalată neconcordanța din nr.52.
+- Adăugate analiza statistică descriptivă și istoricul modificărilor.
 
-Au fost completate extragerile principale lipsă din decembrie 2025:
+Detaliile sunt în [CHANGELOG](CHANGELOG.md) și [release notes v0.2.0](releases/v0.2.0.md).
 
-- 14.12.2025: **41, 23, 12, 48, 32, 43**
-- 18.12.2025: **12, 33, 30, 7, 17, 49**
-- 21.12.2025: **43, 5, 22, 34, 1, 42**
+## Verificări încă restante
 
-Pentru 31.12.2025, cele două extrageri au fost înlocuite cu:
+- Verificare individuală pentru toate extragerile din 2022–2024.
+- Verificare individuală pentru 01.01–01.11.2025.
+- Verificare individuală suplimentară pentru rândurile 2026 și clasificarea P/S acolo unde arhivele diferă.
 
-- Principală: **48, 24, 23, 34, 28, 49**
-- Suplimentară: **24, 23, 28, 45, 49, 7**
+Prin urmare, **versiunea 0.2.0 nu este încă o arhivă validată oficial integral**. Analiza statistică publicată este explicit preliminară și include toate înregistrările existente, nu numai cele confirmate.
 
-Au fost corectate și următoarele înregistrări:
+## Reguli de utilizare
 
-- 23.11.2025: **12, 20, 11, 17, 26, 39** – conform buletinului individual.
-- 27.11.2025: **33, 41, 28, 25, 2, 30** – conform buletinului individual.
-- 18.01.2026: **26, 2, 32, 23, 28, 11** – buletinul individual indică 2, nu 3, cum apărea în tabelul retrospectiv.
-- 26.04.2026: **3, 36, 13, 5, 11, 34** – documentul oficial al extragerii indică 11, nu 1.
-- 24.05.2026: **15, 17, 1, 23, 21, 3** – confirmare secundară; necesită încă identificarea buletinului individual oficial.
+1. Pentru calcule de audit, filtrează după `status_numere` și `status_tip`.
+2. Nu deduplica înregistrările după dată: pot exista extrageri principale și suplimentare în aceeași zi.
+3. Nu trata frecvențele istorice, perechile sau întârzierile ca predicții. Fiecare combinație de 6 numere din 49 are aceeași probabilitate într-o extragere corectă.
+4. Orice modificare viitoare trebuie să includă sursa, motivul corecției și o intrare în CHANGELOG.
 
-## Verificări restante
+## Sursa retrospectivă oficială recentă
 
-1. Verificarea individuală, extragere cu extragere, a înregistrărilor din 2022–2024.
-2. Verificarea individuală a perioadei 01.01–01.11.2025.
-3. Identificarea buletinului oficial individual pentru 24.05.2026.
-4. Confirmarea explicită a tipului principală/suplimentară pentru înregistrările istorice cu două extrageri în aceeași zi. În cazurile neconfirmate, câmpul `status_tip` arată că tipul a fost dedus din ordinea din fișierul-sursă.
-
-Nu se vor elimina înregistrările cu aceeași dată: pot exista extrageri principale și suplimentare în aceeași zi. Tipul și numerele trebuie validate separat.
-
-## Reguli de utilizare pentru analize
-
-- Pentru calcule strict oficiale, filtrează în primul rând după `status_numere` și `status_tip`; nu include automat înregistrările neverificate.
-- Păstrează distincte extragerile principale și suplimentare.
-- Nu interpreta frecvențele, perechile, triplele sau întârzierile istorice ca predicții. Într-o extragere corectă, toate combinațiile de șase numere au aceeași probabilitate.
-- Orice corecție ulterioară trebuie să păstreze sursa, data verificării și explicația modificării în raport.
-
-## Sursa retrospectivă oficială 2025–2026
-
-[Loto-Prono nr. 52, 29 decembrie 2026 – Loteria Română](https://www.loto.ro/storage/2026/12/2026_52.pdf).
-
-## Schema CSV
-
-`id_extragere,data,tip_extragere,numar_1,numar_2,numar_3,numar_4,numar_5,numar_6,status_numere,status_tip,sursa_url,observatii`
-
-Pentru explicațiile detaliate privind reconcilierea și limitările, consultă [raportul de reconciliere](reports/raport_reconciliere_2022_2026.md).
+[Loto-Prono nr. 51 – 22 decembrie 2026](https://www.loto.ro/storage/2026/12/2026_51.pdf) și [Loto-Prono nr. 49 – 8 decembrie 2026](https://www.loto.ro/storage/2026/12/2026_49.pdf).
