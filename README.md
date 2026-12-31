@@ -2,6 +2,7 @@
 
 **Versiune curentă: [0.2.0](releases/v0.2.0.md)**  
 **Data publicării:** 31.12.2026  
+**Snapshot versionat:** [ramura release/v0.2.0](https://github.com/dorin/arhiva-loto-romania/tree/release/v0.2.0)  
 **Stare:** bază consolidată; reconciliere oficială parțială.
 
 Repository-ul conține un registru istoric pentru extragerile Loto 6/49. Versiunea 0.2.0 include corecții documentate, surse oficiale adăugate, o analiză statistică descriptivă și o evidență explicită a verificărilor încă restante.
