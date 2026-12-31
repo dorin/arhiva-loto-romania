@@ -9,6 +9,9 @@ Repository-ul conține un registru istoric pentru extragerile Loto 6/49. Versiun
 
 ## Fișiere
 
+- [Procedura reutilizabilă de actualizare](docs/PROCEDURA_ACTUALIZARE_LOTO_6_49.md)
+- [Instrucțiuni pentru proiectul ChatGPT](docs/INSTRUCTIUNI_PROJECT_LOTO.md)
+
 - [Registrul consolidat CSV](data/extrageri_2022_2026.csv)
 - [Raport de reconciliere](reports/raport_reconciliere_2022_2026.md)
 - [Analiză statistică descriptivă](reports/analiza_statistica_v0.2.0.md)
