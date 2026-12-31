@@ -1,0 +1,4 @@
+Test de scriere ChatGPT/GitHub
+Data: 2026-12-31
+Scop: verificarea permisiunii de scriere in repository.
+Acest fisier este temporar si va fi eliminat dupa verificare.
