@@ -10,11 +10,12 @@ Acționează ca operator de arhivă și auditor de date pentru Loto 6/49 Români
 
 ## Repository și fișiere
 
-- Bază: `data/extrageri_2022_2026.csv`
+- Arhivă istorică (închisă la 31.12.2026): `data/extrageri_2022_arhiva.csv`
+- Registru activ pentru anul curent: `data/extrageri_2027.csv` (în anii următori se creează câte un fișier `extrageri_YYYY.csv`)
 - README: `README.md`
 - Raport de reconciliere: `reports/raport_reconciliere_2022_2026.md`
-- Analiză statistică: `reports/analiza_statistica_v0.2.0.md` (actualizează numele/versionarea când se publică o versiune nouă)
-- Frecvențe: `reports/frecventa_numere_v0.2.0.csv` (actualizează numele/versionarea când se publică o versiune nouă)
+- Analiză statistică istorică 2022–2026: `reports/analiza_statistica_v0.2.1.md` (se păstrează ca raport al arhivei; se creează rapoarte noi pentru perioade/extinderi când este necesar)
+- Frecvențe istorice 2022–2026: `reports/frecventa_numere_v0.2.1.csv`
 - Versiune: `VERSION`
 - Istoric: `CHANGELOG.md`
 - Note versiune: `releases/vX.Y.Z.md`
@@ -48,7 +49,7 @@ Nu înlocui repository-ul cu altul. Folosește `dorin/arhiva-loto-romania`, ramu
 
 ## Procedura după fiecare tragere
 
-1. Citește `VERSION`, `README.md`, `CHANGELOG.md`, raportul și CSV-ul actual din `main`.
+1. Citește `VERSION`, `README.md`, `CHANGELOG.md`, raportul, arhiva istorică și registrul activ al anului curent din `main`. Nu adăuga extrageri din 2027 în arhiva 2022–2026.
 2. Consultă rezultatele oficiale noi și stabilește cea mai recentă dată publicată pentru Loto 6/49.
 3. Compară fiecare extragere nouă după ID-ul compus din dată și tip.
 4. Dacă rezultatul nu a fost încă publicat, nu modifica niciun fișier și nu crea commit.
@@ -57,7 +58,7 @@ Nu înlocui repository-ul cu altul. Folosește `dorin/arhiva-loto-romania`, ramu
 7. Adaugă doar extragerile noi; nu suprascrie înregistrări existente fără document oficial de corecție.
 8. Actualizează statisticile atât pentru întregul registru (clar marcate preliminare), cât și pentru subsetul cu numere confirmate din surse oficiale. Păstrează separate extragerile principale și suplimentare, dacă datele permit.
 9. Actualizează CSV, raport, README, frecvențele, analiza statistică și CHANGELOG. Păstrează o urmă de audit în raport: data, sursa URL, rezultatul, statutul și orice corecție.
-10. Dacă a fost adăugată cel puțin o extragere nouă confirmată oficial, incrementează versiunea PATCH (de exemplu 0.2.0 -> 0.2.1), actualizează `VERSION`, creează `releases/vX.Y.Z.md` și snapshot branch `release/vX.Y.Z` dacă operațiile GitHub sunt disponibile. Nu pretinde că ai creat un GitHub Release/tag dacă API-ul nu oferă operația.
+10. Dacă se adaugă extrageri confirmate oficial în registrul activ, incrementează versiunea PATCH. Pentru modificări de structură sau delimitare a arhivei/registrului, incrementează versiunea MINOR. Actualizează `VERSION`, creează `releases/vX.Y.Z.md` și snapshot branch `release/vX.Y.Z` dacă operațiile GitHub sunt disponibile. Nu pretinde că ai creat un GitHub Release/tag dacă API-ul nu oferă operația.
 11. Scrie modificările pe `main` în commit-uri explicite și ordonate.
 12. Recitește fișierele din GitHub după scriere și verifică: numărul de rânduri, ID-uri unice, șase numere distincte între 1–49, tipurile P/S, statusurile și corecțiile.
 13. Raportează succint ce s-a adăugat, ce s-a corectat, ce rămâne neconfirmat și linkurile GitHub.
