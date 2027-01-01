@@ -1,4 +1,4 @@
-# Changelog
+# Changelog\n\n## [0.2.1] – 2027-01-01\n\n### Adăugat\n- 2026-12-31 principală: 32,39,22,25,26,24 – confirmată prin pagina oficială Loteria Română și buletinul individual.\n- 2026-12-31 suplimentară: 13,43,5,31,23,46 – confirmată prin pagina oficială Loteria Română și buletinul individual.\n- Actualizate statisticile complete și cele pentru subsetul confirmat oficial; 396 de înregistrări rămân neconfirmate individual.\n
 
 Toate modificările relevante ale arhivei Loto 6/49 sunt consemnate aici.
 
