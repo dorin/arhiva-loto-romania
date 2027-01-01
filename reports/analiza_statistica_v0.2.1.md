@@ -1,7 +1,7 @@
 # Analiză statistică descriptivă Loto 6/49 – versiunea 0.2.1
 
 **Data calculului:** 01.01.2027  
-**Sursă:** `data/extrageri_2022_2026.csv` din ramura `main`.
+**Sursă:** `data/extrageri_2022_arhiva.csv` din ramura `main`.
 
 > Analiza este descriptivă, nu predictivă. Fiecare combinație de șase numere din 49 are aceeași probabilitate într-o extragere corectă. Setul complet include înregistrări neverificate individual; interpretarea subsetului confirmat este separată.
 
