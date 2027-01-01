@@ -12,12 +12,14 @@ Repository-ul conține un registru istoric pentru extragerile Loto 6/49. Versiun
 - [Procedura reutilizabilă de actualizare](docs/PROCEDURA_ACTUALIZARE_LOTO_6_49.md)
 - [Instrucțiuni pentru proiectul ChatGPT](docs/INSTRUCTIUNI_PROJECT_LOTO.md)
 - [Arhiva cumulativă 2022–prezent](data/extrageri_2022_arhiva.csv)
-- [Raport de reconciliere](reports/raport_reconciliere_2022_2026.md)
-- [Analiză statistică descriptivă a arhivei 2022–2026](reports/analiza_statistica_v0.2.1.md)
-- [Frecvențe istorice 2022–2026 pentru toate înregistrările și subsetul confirmat](reports/frecventa_numere_v0.2.1.csv)
+- [Raport de reconciliere 2022–2026](reports/raport_reconciliere_2022_2026.md)
+- [Analiză statistică descriptivă 2022–2026 – raportul istoric disponibil](reports/analiza_statistica_v0.2.1.md)
+- [Frecvențe numerice 2022–2026 – setul istoric disponibil](reports/frecventa_numere_v0.2.1.csv)
 - [Istoricul modificărilor](CHANGELOG.md)
-- [Notele versiunii 0.4.0](releases/v0.3.0.md)
+- [Notele versiunii curente 0.4.0](releases/v0.4.0.md)
 - [Fișierul VERSION](VERSION)
+
+**Notă privind rapoartele statistice:** fișierele de analiză și frecvențe enumerate mai sus sunt cele mai recente rapoarte statistice identificate în repository la 01.01.2027, dar acoperă perioada istorică 2022–2026 și poartă versiunea lor proprie de raport. Ele nu trebuie confundate cu versiunea curentă a arhivei (0.4.0) și nu includ automat actualizări ulterioare ale registrului. La fiecare actualizare, verifică din nou directorul `reports/` și actualizează această secțiune dacă apar rapoarte mai noi.
 
 ## Situația registrului cumulativ la 01.01.2027 (date până la 31.12.2026)
 
@@ -26,7 +28,7 @@ Repository-ul conține un registru istoric pentru extragerile Loto 6/49. Versiun
 | Înregistrări | 526 |
 | Extrageri principale | 505 |
 | Extrageri suplimentare | 21 |
-| Înregistrări structurale invalide | 0 |
+| Înregistrări structural invalide | 0 |
 | ID-uri duplicate | 0 |
 | Interval acoperit | 2022–31.12.2026 |
 
@@ -41,7 +43,7 @@ Repository-ul conține un registru istoric pentru extragerile Loto 6/49. Versiun
 | 2026 | 106 |
 | **Total** | **526** |
 
-### Statutul verificării numerelor
+### Statutul verificării numerelor (`status_numere`)
 
 | Statut | Înregistrări |
 |---|---:|
@@ -51,9 +53,9 @@ Repository-ul conține un registru istoric pentru extragerile Loto 6/49. Versiun
 | `neconfirmat_individual` | 396 |
 | **Total** | **526** |
 
-**Atenție:** `confirmat_arhiva_oficiala` înseamnă confirmare într-o ediție retrospectivă oficială Loto-Prono, nu neapărat într-un buletin individual. Unele ediții retrospective conțin ele însele neconcordanțe; raportul de reconciliere arată ce sursă a fost preferată și de ce.
+**Atenție:** tabelul de mai sus descrie numai `status_numere`. `confirmat_arhiva_oficiala` înseamnă confirmare într-o ediție retrospectivă oficială Loto-Prono, nu neapărat într-un buletin individual. Unele ediții retrospective conțin ele însele neconcordanțe; raportul de reconciliere arată ce sursă a fost preferată și de ce. Statutul tipului P/S (`status_tip`) se evaluează separat. Prin urmare, cele 130 de înregistrări cu numere confirmate nu trebuie considerate automat integral verificate.
 
-## Ce s-a schimbat față de v0.1
+## Modificări de date și reconciliere incluse în istoricul arhivei
 
 - Corectat rezultatul din **20.11.2025**: 36, 47, 33, **17**, 34, 3.
 - Corectat rezultatul din **21.12.2025**: 43, 5, 22, 34, **11**, 42.
@@ -65,7 +67,7 @@ Repository-ul conține un registru istoric pentru extragerile Loto 6/49. Versiun
 - Confirmat rezultatul din 26.04.2026 pe baza arhivelor oficiale nr.18 și nr.51; semnalată neconcordanța din nr.52.
 - Actualizate analiza statistică și frecvențele separat pentru toate înregistrările și subsetul confirmat oficial.
 
-Detaliile sunt în [CHANGELOG](CHANGELOG.md), [raportul de reconciliere](reports/raport_reconciliere_2022_2026.md) și [release notes v0.2.1](releases/v0.2.1.md).
+Detaliile sunt în [CHANGELOG](CHANGELOG.md), [raportul de reconciliere](reports/raport_reconciliere_2022_2026.md) și [notele versiunii curente 0.4.0](releases/v0.4.0.md).
 
 ## Verificări încă restante
 
@@ -73,11 +75,11 @@ Detaliile sunt în [CHANGELOG](CHANGELOG.md), [raportul de reconciliere](reports
 - Verificare individuală pentru 01.01–01.11.2025.
 - Verificare individuală suplimentară pentru rândurile 2026 și clasificarea P/S acolo unde arhivele diferă.
 
-Prin urmare, **versiunea 0.2.1 nu este o arhivă validată oficial integral**. În continuare, 396 de înregistrări sunt neconfirmate individual.
+**Starea validării registrului curent (v0.4.0):** arhiva nu este validată oficial integral. La data de referință, 396 de înregistrări au statutul `neconfirmat_individual` pentru numere. În plus, confirmarea integrală a fiecărei înregistrări necesită verificarea separată a câmpului `status_tip`.
 
 ## Reguli de utilizare
 
-1. Pentru calcule de audit, filtrează după `status_numere` și `status_tip`.
+1. Pentru calcule de audit, filtrează separat după `status_numere` și `status_tip`; precizează dacă analiza include numere confirmate sau numai înregistrări integral verificate.
 2. Nu deduplica înregistrările după dată: pot exista extrageri principale și suplimentare în aceeași zi.
 3. Nu trata frecvențele istorice, perechile sau întârzierile ca predicții. Fiecare combinație de 6 numere din 49 are aceeași probabilitate într-o extragere corectă.
 4. Orice modificare viitoare trebuie să includă sursa, motivul corecției și o intrare în CHANGELOG.
