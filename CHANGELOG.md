@@ -1,6 +1,14 @@
-# Changelog\n\n## [0.2.1] – 2027-01-01\n\n### Adăugat\n- 2026-12-31 principală: 32,39,22,25,26,24 – confirmată prin pagina oficială Loteria Română și buletinul individual.\n- 2026-12-31 suplimentară: 13,43,5,31,23,46 – confirmată prin pagina oficială Loteria Română și buletinul individual.\n- Actualizate statisticile complete și cele pentru subsetul confirmat oficial; 396 de înregistrări rămân neconfirmate individual.\n
+# Changelog
 
 Toate modificările relevante ale arhivei Loto 6/49 sunt consemnate aici.
+
+## [0.2.1] – 2027-01-01
+
+### Adăugat
+- 2026-12-31 principală: 32,39,22,25,26,24 – confirmată prin rezultatele oficiale Loteria Română și buletinul individual.
+- 2026-12-31 suplimentară: 13,43,5,31,23,46 – confirmată prin rezultatele oficiale Loteria Română și buletinul individual.
+- Actualizate raportul de reconciliere, README și statisticile pentru toate înregistrările și separat pentru subsetul confirmat oficial.
+- Numărul înregistrărilor neconfirmate individual este 396 din 526.
 
 ## [0.2.0] – 2026-12-31
 
@@ -15,7 +23,7 @@ Toate modificările relevante ale arhivei Loto 6/49 sunt consemnate aici.
 - 2026-05-24: 15,17,1,23,21,3 – confirmat în arhiva oficială Loto-Prono nr.49.
 
 ### Adăugat
-- Raport statistic descriptiv preliminar pentru toate cele 524 de înregistrări.
+- Raport statistic descriptiv preliminar pentru cele 524 de înregistrări.
 - CSV cu frecvența observată a numerelor 1–49.
 - Release notes, fișier VERSION și raport de reconciliere actualizat.
 - README extins cu diferențele față de versiunea 0.1.
