@@ -1,6 +1,7 @@
 # Raport de reconciliere – Loto 6/49
 
-**Versiune:** 0.2.1  
+**Versiune de reconciliere a datelor:** 0.2.1  
+**Clarificare structurală:** 0.4.0 – registru cumulativ  
 **Data:** 01.01.2027  
 **Ramură:** `main`
 
@@ -45,3 +46,13 @@ Documentele individuale poartă antetul Loteriei Române; pagina oficială loto.
 - Continuarea verificării individuale pentru toate extragerile din 2026 și confirmarea tipului P/S acolo unde documentele istorice nu sunt explicite.
 
 **Concluzie:** versiunea 0.2.1 include cele două trageri oficiale din 31.12.2026. Arhiva nu este declarată integral validată: 396 înregistrări rămân neconfirmate individual.
+
+
+## Clarificare privind registrul cumulativ (v0.4.0)
+
+Fișierul `data/extrageri_2022_arhiva.csv` rămâne registrul unic. Denumirea nu limitează perioada la 2022–2026: în același fișier se vor adăuga toate extragerile din 2027 și din anii ulteriori. Fișierul separat `data/extrageri_2027.csv` a fost eliminat.
+
+## Disclaimer – limitarea responsabilității privind datele
+
+Arhiva este pusă la dispoziție exclusiv în scop informativ, documentar și statistic. Deși se depun eforturi pentru colectarea, verificarea și actualizarea datelor pe baza surselor disponibile, **nu ne asumăm responsabilitatea și nu garantăm corectitudinea, completitudinea, actualitatea sau lipsa erorilor din datele publicate**. Pot exista erori de transcriere, omisiuni, întârzieri de publicare ori neconcordanțe între surse. Utilizatorul trebuie să verifice rezultatele direct la Loteria Română și în documentele oficiale înainte de a se baza pe acestea. Datele și analizele nu constituie recomandări de joc și nu pot prezice rezultatele viitoare.
+
