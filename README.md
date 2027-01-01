@@ -1,9 +1,9 @@
 # Arhiva Loto România – Loto 6/49
 
-**Versiune curentă: [0.2.0](releases/v0.2.0.md)**  
-**Data publicării:** 31.12.2026  
-**Snapshot versionat:** [ramura release/v0.2.0](https://github.com/dorin/arhiva-loto-romania/tree/release/v0.2.0)  
-**Stare:** bază consolidată; reconciliere oficială parțială.
+**Versiune curentă: [0.2.1](releases/v0.2.1.md)**  
+**Data publicării:** 01.01.2127  
+**Snapshot versionat:** [ramura release/v0.2.1](https://github.com/dorin/arhiva-loto-romania/tree/release/v0.2.1)  
+**Stare:** bază actualizată; reconciliere oficială parțială.
 
 Repository-ul conține un registru istoric pentru extragerile Loto 6/49. Versiunea 0.2.0 include corecții documentate, surse oficiale adăugate, o analiză statistică descriptivă și o evidență explicită a verificărilor încă restante.
 
@@ -14,22 +14,22 @@ Repository-ul conține un registru istoric pentru extragerile Loto 6/49. Versiun
 
 - [Registrul consolidat CSV](data/extrageri_2022_2026.csv)
 - [Raport de reconciliere](reports/raport_reconciliere_2022_2026.md)
-- [Analiză statistică descriptivă](reports/analiza_statistica_v0.2.0.md)
-- [Frecvența tuturor numerelor 1–49](reports/frecventa_numere_v0.2.0.csv)
+- [Analiză statistică descriptivă](reports/analiza_statistica_v0.2.1.md)
+- [Frecvența tuturor numerelor 1–49](reports/frecventa_numere_v0.2.1.csv)
 - [Istoricul modificărilor](CHANGELOG.md)
-- [Notele versiunii 0.2.0](releases/v0.2.0.md)
+- [Notele versiunii 0.2.0](releases/v0.2.1.md)
 - [Fișierul VERSION](VERSION)
 
-## Situația bazei de date în v0.2.0
+## Situația bazei de date în v0.2.1
 
 | Indicator | Valoare |
 |---|---:|
-| Înregistrări | 524 |
-| Extrageri principale | 504 |
+| Înregistrări | 526 |
+| Extrageri principale | 505 |
 | Extrageri suplimentare | 20 |
 | Înregistrări structurale invalide | 0 |
 | ID-uri duplicate | 0 |
-| Interval acoperit | 2022–24.12.2026 |
+| Interval acoperit | 2022–31.12.2026 |
 
 ### Înregistrări pe an
 
@@ -58,11 +58,11 @@ Repository-ul conține un registru istoric pentru extragerile Loto 6/49. Versiun
 - Corectat rezultatul din **20.11.2025**: 36, 47, 33, **17**, 34, 3.
 - Corectat rezultatul din **21.12.2025**: 43, 5, 22, 34, **11**, 42.
 - Confirmate cu buletine oficiale înregistrările 19.06.2022 și 12.01.2023; numerele existente erau deja corecte.
-- Confirmat oficial în arhiva retrospectivă rezultatul din 24.05.2026 și actualizat statutul acestuia.
+- Confirmat oficial în arhiva retrospectivă rezultatul din 24.05.2026 și actualizat statutul acestuia.\n- Adăugate extragerile principală și suplimentară din 31.12.2026, confirmate în pagina oficială Loteria Română și în buletinele individuale.
 - Confirmat rezultatul din 26.04.2026 pe baza arhivelor oficiale nr.18 și nr.51; semnalată neconcordanța din nr.52.
 - Adăugate analiza statistică descriptivă și istoricul modificărilor.
 
-Detaliile sunt în [CHANGELOG](CHANGELOG.md) și [release notes v0.2.0](releases/v0.2.0.md).
+Detaliile sunt în [CHANGELOG](CHANGELOG.md) și [release notes v0.2.1](releases/v0.2.1.md).
 
 ## Verificări încă restante
 
