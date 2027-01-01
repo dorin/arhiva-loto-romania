@@ -1,25 +1,26 @@
 # Arhiva Loto România – Loto 6/49
 
-**Versiune curentă: [0.2.1](releases/v0.2.1.md)**  
+**Versiune curentă: [0.3.0](releases/v0.3.0.md)**  
 **Data publicării:** 01.01.2027  
-**Snapshot versionat:** [ramura release/v0.2.1](https://github.com/dorin/arhiva-loto-romania/tree/release/v0.2.1)  
+**Snapshot versionat:** [ramura release/v0.3.0](https://github.com/dorin/arhiva-loto-romania/tree/release/v0.3.0)  
 **Stare:** bază actualizată; reconciliere oficială parțială.
 
-Repository-ul conține un registru istoric pentru extragerile Loto 6/49. Versiunea 0.2.1 include extragerile speciale din 31.12.2026, sursele documentare, analiza statistică descriptivă și evidența verificărilor încă restante.
+Repository-ul conține un registru istoric pentru extragerile Loto 6/49. Versiunea 0.3.0 închide arhiva istorică 2022–2026 și separă registrul activ pentru extragerile din 2027. Conținutul numeric al arhivei istorice este păstrat neschimbat.
 
 ## Fișiere
 
 - [Procedura reutilizabilă de actualizare](docs/PROCEDURA_ACTUALIZARE_LOTO_6_49.md)
 - [Instrucțiuni pentru proiectul ChatGPT](docs/INSTRUCTIUNI_PROJECT_LOTO.md)
-- [Registrul consolidat CSV](data/extrageri_2022_2026.csv)
+- [Arhiva istorică 2022–2026](data/extrageri_2022_arhiva.csv)
+- [Registrul activ 2027](data/extrageri_2027.csv)
 - [Raport de reconciliere](reports/raport_reconciliere_2022_2026.md)
-- [Analiză statistică descriptivă v0.2.1](reports/analiza_statistica_v0.2.1.md)
-- [Frecvențe pentru toate înregistrările și subsetul confirmat](reports/frecventa_numere_v0.2.1.csv)
+- [Analiză statistică descriptivă a arhivei 2022–2026](reports/analiza_statistica_v0.2.1.md)
+- [Frecvențe istorice 2022–2026 pentru toate înregistrările și subsetul confirmat](reports/frecventa_numere_v0.2.1.csv)
 - [Istoricul modificărilor](CHANGELOG.md)
-- [Notele versiunii 0.2.1](releases/v0.2.1.md)
+- [Notele versiunii 0.3.0](releases/v0.3.0.md)
 - [Fișierul VERSION](VERSION)
 
-## Situația bazei de date în v0.2.1
+## Situația arhivei istorice 2022–2026 în v0.3.0
 
 | Indicator | Valoare |
 |---|---:|
@@ -74,6 +75,10 @@ Detaliile sunt în [CHANGELOG](CHANGELOG.md), [raportul de reconciliere](reports
 - Verificare individuală suplimentară pentru rândurile 2026 și clasificarea P/S acolo unde arhivele diferă.
 
 Prin urmare, **versiunea 0.2.1 nu este o arhivă validată oficial integral**. În continuare, 396 de înregistrări sunt neconfirmate individual.
+
+## Registrul activ 2027
+
+Fișierul `data/extrageri_2027.csv` este inițializat cu antetul CSV și va primi exclusiv extragerile din anul 2027. Arhiva `data/extrageri_2022_arhiva.csv` este închisă la 31.12.2026 și nu se modifică decât pentru corecții istorice susținute de documente oficiale.
 
 ## Reguli de utilizare
 
