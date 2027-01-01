@@ -1,26 +1,25 @@
 # Arhiva Loto România – Loto 6/49
 
-**Versiune curentă: [0.3.0](releases/v0.3.0.md)**  
+**Versiune curentă: [0.4.0](releases/v0.4.0.md)**  
 **Data publicării:** 01.01.2027  
-**Snapshot versionat:** [ramura release/v0.3.0](https://github.com/dorin/arhiva-loto-romania/tree/release/v0.3.0)  
+**Snapshot versionat:** [ramura release/v0.4.0](https://github.com/dorin/arhiva-loto-romania/tree/release/v0.4.0)  
 **Stare:** bază actualizată; reconciliere oficială parțială.
 
-Repository-ul conține un registru istoric pentru extragerile Loto 6/49. Versiunea 0.3.0 închide arhiva istorică 2022–2026 și separă registrul activ pentru extragerile din 2027. Conținutul numeric al arhivei istorice este păstrat neschimbat.
+Repository-ul conține un registru istoric pentru extragerile Loto 6/49. Versiunea 0.4.0 stabilește un singur registru cumulativ: `data/extrageri_2022_arhiva.csv`. Acesta începe cu extragerile din 2022 și va include, în ordine cronologică, toate extragerile ulterioare, inclusiv cele din 2027 și anii următori. Nu se creează fișiere CSV anuale separate.
 
 ## Fișiere
 
 - [Procedura reutilizabilă de actualizare](docs/PROCEDURA_ACTUALIZARE_LOTO_6_49.md)
 - [Instrucțiuni pentru proiectul ChatGPT](docs/INSTRUCTIUNI_PROJECT_LOTO.md)
-- [Arhiva istorică 2022–2026](data/extrageri_2022_arhiva.csv)
-- [Registrul activ 2027](data/extrageri_2027.csv)
+- [Arhiva cumulativă 2022–prezent](data/extrageri_2022_arhiva.csv)
 - [Raport de reconciliere](reports/raport_reconciliere_2022_2026.md)
 - [Analiză statistică descriptivă a arhivei 2022–2026](reports/analiza_statistica_v0.2.1.md)
 - [Frecvențe istorice 2022–2026 pentru toate înregistrările și subsetul confirmat](reports/frecventa_numere_v0.2.1.csv)
 - [Istoricul modificărilor](CHANGELOG.md)
-- [Notele versiunii 0.3.0](releases/v0.3.0.md)
+- [Notele versiunii 0.4.0](releases/v0.3.0.md)
 - [Fișierul VERSION](VERSION)
 
-## Situația arhivei istorice 2022–2026 în v0.3.0
+## Situația registrului cumulativ la 01.01.2027 (date până la 31.12.2026)
 
 | Indicator | Valoare |
 |---|---:|
@@ -76,16 +75,16 @@ Detaliile sunt în [CHANGELOG](CHANGELOG.md), [raportul de reconciliere](reports
 
 Prin urmare, **versiunea 0.2.1 nu este o arhivă validată oficial integral**. În continuare, 396 de înregistrări sunt neconfirmate individual.
 
-## Registrul activ 2027
-
-Fișierul `data/extrageri_2027.csv` este inițializat cu antetul CSV și va primi exclusiv extragerile din anul 2027. Arhiva `data/extrageri_2022_arhiva.csv` este închisă la 31.12.2026 și nu se modifică decât pentru corecții istorice susținute de documente oficiale.
-
 ## Reguli de utilizare
 
 1. Pentru calcule de audit, filtrează după `status_numere` și `status_tip`.
 2. Nu deduplica înregistrările după dată: pot exista extrageri principale și suplimentare în aceeași zi.
 3. Nu trata frecvențele istorice, perechile sau întârzierile ca predicții. Fiecare combinație de 6 numere din 49 are aceeași probabilitate într-o extragere corectă.
 4. Orice modificare viitoare trebuie să includă sursa, motivul corecției și o intrare în CHANGELOG.
+
+## Disclaimer – limitarea responsabilității privind datele
+
+Arhiva este pusă la dispoziție exclusiv în scop informativ, documentar și statistic. Deși se depun eforturi pentru colectarea, verificarea și actualizarea datelor pe baza surselor disponibile, **nu ne asumăm responsabilitatea și nu garantăm corectitudinea, completitudinea, actualitatea sau lipsa erorilor din datele publicate**. Pot exista erori de transcriere, omisiuni, întârzieri de publicare ori neconcordanțe între surse. Utilizatorul trebuie să verifice rezultatele direct la Loteria Română și în documentele oficiale înainte de a se baza pe acestea. Datele și analizele nu constituie recomandări de joc și nu pot prezice rezultatele viitoare.
 
 ## Surse oficiale recente
 
