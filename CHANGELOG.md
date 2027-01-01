@@ -2,6 +2,15 @@
 
 Toate modificările relevante ale arhivei Loto 6/49 sunt consemnate aici.
 
+## [0.3.0] – 2027-01-01
+
+### Modificat
+- Închisă arhiva istorică 2022–2026 și redenumit fișierul în `data/extrageri_2022_arhiva.csv`, fără modificarea conținutului numeric sau a statuturilor.
+- Creat `data/extrageri_2027.csv` ca registru activ separat pentru anul 2027.
+- Actualizate README, procedura și instrucțiunile proiectului pentru noua structură.
+- Păstrate rapoartele statistice v0.2.1 ca analiză de referință a perioadei 2022–2026.
+
+
 ## [0.2.1] – 2027-01-01
 
 ### Adăugat
