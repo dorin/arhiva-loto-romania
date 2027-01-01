@@ -1,47 +1,47 @@
 # Raport de reconciliere – Loto 6/49
 
-**Versiune:** 0.2.0  
-**Data:** 31.12.2026
+**Versiune:** 0.2.1  
+**Data:** 01.01.2027  
+**Ramură:** `main`
 
-## Rezumat
+## Rezumatul actualizării
 
-Registrul are 524 rânduri: 504 principale și 20 suplimentare. Nu există rânduri cu format invalid sau ID-uri duplicate. Aceste controale sunt structurale, nu înlocuiesc validarea sursei.
+Au fost adăugate două înregistrări pentru tragerile speciale din 31.12.2026, după verificarea rezultatelor publicate de Loteria Română și confruntarea cu buletinele individuale:
+- **Tragerea principală (P):** 32, 39, 22, 25, 26, 24.
+- **Tragerea suplimentară (S):** 13, 43, 5, 31, 23, 46.
 
-### Statut numere
-- `confirmat_arhiva_oficiala`: 118
-- `confirmat_buletin_oficial`: 10
-- `neconfirmat_individual`: 396
+Pagina oficială de rezultate: https://www.loto.ro/loto-new/newLotoSiteNexioFinalVersion/web/app2.php/jocuri/649_si_noroc/rezultate_extragere.html  
+Buletin individual – principală: https://www.romaniatv.net/wp-content/uploads/2026/12/Loto-649-Tr-Principala.pdf#page=1  
+Buletin individual – suplimentară: https://www.romaniatv.net/wp-content/uploads/2026/12/Loto-649-Tr-Suplimentara.pdf#page=1
 
-## Corecții aplicate în v0.2.0
+Documentele individuale poartă antetul Loteriei Române; pagina oficială loto.ro afișează rezultatele grafice și situațiile câștigurilor corespunzătoare. Înregistrările sunt separate prin ID: `649-20261231-P` și `649-20261231-S`.
 
-1. **20.11.2025**: 36,47,33,17,34,3. Numărul 39 din versiunea anterioară a fost corectat la 17, conform tabelului oficial retrospectiv Loto-Prono nr.51, p.4: https://www.loto.ro/storage/2026/12/2026_51.pdf#page=4
-2. **21.12.2025**: 43,5,22,34,11,42. Numărul 1 din versiunea anterioară a fost corectat la 11, conform aceluiași tabel oficial nr.51. Ediția nr.52 are o valoare diferită în acest rând.
-3. **24.05.2026**: 15,17,1,23,21,3. Confirmat în tabelul oficial Loto-Prono nr.49: https://www.loto.ro/storage/2026/12/2026_49.pdf#page=4. Statutul a fost ridicat de la sursă secundară la arhivă oficială.
-4. **26.04.2026**: 3,36,13,5,11,34. Confirmat în arhivele oficiale nr.18 și nr.51. Nr.52 are o valoare contradictorie la numărul cinci; s-a păstrat 11, concordant între celelalte două ediții: https://www.loto.ro/storage/2026/05/2026_18.pdf#page=4 și https://www.loto.ro/storage/2026/12/2026_51.pdf#page=4.
-5. **19.06.2022**: buletinul individual oficial confirmă 28,26,9,2,48,5; rândul CSV era deja corect: https://www.loto.ro/storage/2022/06/Loto_649-1.pdf#page=1.
-6. **12.01.2023**: buletinul individual oficial confirmă 6,2,4,7,12,39; rândul CSV era deja corect: https://www.loto.ro/storage/2023/01/2023_03.pdf#page=2.
+## Situația registrului după actualizare
 
-## Revizuirea afirmațiilor anterioare
+| Indicator | Valoare |
+|---|---:|
+| Înregistrări totale | 526 |
+| Extrageri principale | 505 |
+| Extrageri suplimentare | 21 |
+| Confirmate prin arhivă oficială | 118 |
+| Confirmate prin buletin oficial | 10 |
+| Confirmate prin document oficial | 2 |
+| Neconfirmate individual | 396 |
+| ID-uri duplicate | 0 (validat) |
+| Înregistrări cu structură numerică invalidă | 0 (validat) |
 
-În cursul conversației au fost comunicate două presupuse corecții care nu sunt reale:
-- 19.06.2022: rezultatul oficial este 28,26,9,2,48,5; CSV-ul inițial avea deja aceste numere.
-- 12.01.2023: rezultatul oficial este 6,2,4,7,12,39; CSV-ul inițial avea deja aceste numere.
+## Istoricul modificărilor în 0.2.1
 
-Acestea au fost verificate și nu s-a modificat setul numeric al acestor rânduri.
-
-## Neconcordanțe între publicații oficiale
-
-Tabelele retrospective pot avea erori de transcriere. Exemple:
-- 20.11.2025 și 21.12.2025: valorile din nr.51 au fost preferate versiunii contradictorii din nr.52.
-- 26.04.2026: nr.18 și nr.51 indică 11; nr.52 indică 1.
-- 24.05.2026: nr.49 conține toate cele șase numere; nr.52 lasă ultima celulă necompletată.
-- 23.11.2025 și 27.11.2025: tabelul nr.52 are respectiv o dublare de număr și o celulă lipsă; s-au păstrat valorile stabilite în buletinele/edițiile anterioare.
+- Adăugat `649-20261231-P`: 32,39,22,25,26,24.
+- Adăugat `649-20261231-S`: 13,43,5,31,23,46.
+- Ambele înregistrări au statutul `confirmat_document_oficial` și tipul `confirmat_oficial`.
+- Actualizate statisticile pentru întregul registru și separat pentru subsetul cu numere confirmate oficial.
+- Actualizate README, CHANGELOG, VERSION și notele versiunii.
 
 ## Verificări încă restante
 
-- 2022–2024: reconciliere individuală completă, tragere cu tragere.
-- 01.01–01.11.2025: reconciliere individuală completă.
-- 2026: continuarea comparării între buletinele individuale și edițiile retrospective, pentru fiecare extragere.
-- Confirmarea documentară a tipului P/S pentru toate zilele cu înregistrări multiple.
+- Reconciliere individuală completă pentru extragerile istorice 2022–2024.
+- Reconciliere individuală pentru 01.01–01.11.2025.
+- Continuarea verificării individuale pentru toate extragerile din 2026 și confirmarea tipului P/S acolo unde documentele istorice nu sunt explicite.
 
-**Concluzie:** v0.2.0 este o actualizare controlată, cu corecții documentate și statut per rând. Nu este declarată arhivă complet validată.
+**Concluzie:** versiunea 0.2.1 include cele două trageri oficiale din 31.12.2026. Arhiva nu este declarată integral validată: 396 înregistrări rămân neconfirmate individual.
