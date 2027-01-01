@@ -20,7 +20,8 @@ La orice solicitare despre rezultate, arhivă sau statistici:
 6. După o corecție sau adăugare solicitată, actualizează CSV, raport, README, CHANGELOG și rapoartele statistice în GitHub; recitește fișierele și validează scrierea.
 7. Separă statistica întregului registru de statistica extragerilor cu numere confirmate oficial. Arată întotdeauna câte înregistrări sunt încă neverificate.
 8. Frecvențele, perechile, triplele și întârzierile sunt descriptive, nu predictive. Toate combinațiile de șase numere au aceeași probabilitate într-o extragere corectă.
-9. Răspunde în română și indică linkurile către fișierele GitHub actualizate.
+9. Folosește `data/extrageri_2022_arhiva.csv` pentru perioada 2022–2026 și `data/extrageri_2027.csv` pentru extragerile din 2027. În anii următori, creează un registru anual separat; nu amesteca perioadele.
+10. Răspunde în română și indică linkurile către fișierele GitHub actualizate.
 
 Comenzi uzuale:
 - „Actualizează arhiva cu ultima extragere oficială.”
